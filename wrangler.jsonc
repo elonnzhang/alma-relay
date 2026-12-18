@@ -22,7 +22,7 @@
         //   TURN_PROVIDER           "coturn" (default) or "cloudflare"
         //   TURN_KEY_ID / TURN_KEY_API_TOKEN   Cloudflare TURN key (TURN_PROVIDER=cloudflare)
         //
-        // "LOCATION_HINT": "auto",          // "auto" (nearest of apac/enam/wnam/weur via request.cf) or a fixed hint like "apac"
+        "LOCATION_HINT": "apac",
         // "DEFAULT_LOCATION_HINT": "apac",  // fallback region when LOCATION_HINT="auto" and request.cf is absent
         // "LEGACY_FALLBACK": "0",           // skip probing un-hinted legacy DOs once all desktops migrated
         // "FLOW_STREAM_WINDOW_KB": "16384", // protocol-3 per-stream window (default 1024 KiB; raise on high-RTT links)
